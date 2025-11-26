@@ -1,0 +1,9 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "/Users/varaddigambarvaidya/Desktop/mysql-connector-j-9.0.0 2/**/*.jar",
+        "/Users/varaddigambarvaidya/Downloads/mysql-connector-j-9.0.0/mysql-connector-j-9.0.0.jar",
+        "/Users/varaddigambarvaidya/Downloads/mysql-connector-j-9.5.0/**/*.jar"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
+}
